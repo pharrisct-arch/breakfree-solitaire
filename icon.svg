@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#0f5132"/>
+      <stop offset="60%" stop-color="#093520"/>
+      <stop offset="100%" stop-color="#051f13"/>
+    </radialGradient>
+    <linearGradient id="chain-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="rgba(167,243,208,0.28)" stroke-width="8"/>
+  <g transform="translate(56, 56) scale(16.66)" fill="none">
+    <path d="M9.5 6.5 L6.2 6.5 A4.5 4.5 0 0 0 6.2 15.5 L9.5 15.5" stroke="url(#chain-grad)" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M14.5 8.5 L17.8 8.5 A4.5 4.5 0 0 1 17.8 17.5 L14.5 17.5" stroke="url(#chain-grad)" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="12" y1="3.5" x2="12" y2="6" stroke="#f8fafc" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="12" y1="18" x2="12" y2="20.5" stroke="#f8fafc" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</svg>
